@@ -843,8 +843,10 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .pn-year.pn-y-same { background: var(--ci-navy-3); }
 .pn-year.pn-y-none { color: var(--ci-silver-1); }
 .pn-year { position: relative; }
-.pn-y-dot { position: absolute; top: 3px; right: 3px; width: 0.42rem; height: 0.42rem; border-radius: 50%; background: var(--ci-sunrise-1); }
-.pn-year.pn-y-new .pn-y-dot { box-shadow: 0 0 0 1px #fff; }
+.pn-y-dot {
+  position: absolute; bottom: 3px; right: 3px; box-sizing: border-box; width: 0.4rem; height: 0.4rem;
+  border-radius: 50%; background: var(--ci-sunrise-2); border: 1.5px solid var(--ci-sunrise-1);
+}
 .pn-y-dot.pn-y-dot-key { position: static; display: inline-block; vertical-align: 0; margin-right: 0.3rem; }
 .pn-yearkey + .pn-yearkey { margin-top: 0.15rem; }
 /* One line for the three fill states (2026-12-03, per David). */
