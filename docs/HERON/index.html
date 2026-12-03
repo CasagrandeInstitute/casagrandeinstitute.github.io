@@ -847,7 +847,6 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .pn-year.pn-y-new .pn-y-dot { box-shadow: 0 0 0 1px #fff; }
 .pn-y-dot.pn-y-dot-key { position: static; display: inline-block; vertical-align: 0; margin-right: 0.3rem; }
 .pn-yearkey + .pn-yearkey { margin-top: 0.15rem; }
-.pn-yearkey-h { font-weight: 600; margin-right: -0.2rem; }
 .pn-year[aria-current="true"] { outline: 2px solid var(--ci-red-1); outline-offset: 1px; }
 .pn-yearkey { display: flex; gap: 0.55rem; flex-wrap: wrap; font-size: 0.72rem; color: var(--ci-navy-2); }
 .pn-yearkey i { display: inline-block; width: 0.7rem; height: 0.7rem; vertical-align: -1px; margin-right: 0.25rem; border: 1px solid var(--ci-silver-2); }
@@ -2379,7 +2378,7 @@ span.pn-stale { color: var(--ci-red-1); }
     // The collection picker (2026-11-20, per David: it replaced the dropdown
     // and the right column's Over time card).
     $("pn-history").innerHTML = `<span class="pn-label">IPEDS collection</span><div class="pn-years">${cells}</div>
-      <div class="pn-yearkey"><span class="pn-yearkey-h">Its group:</span><span><i style="background:${PAL.navy1}"></i>New or changed</span><span><i style="background:${PAL.navy3}"></i>Unchanged</span><span><i></i>None filed</span></div>
+      <div class="pn-yearkey"><span><i style="background:${PAL.navy1}"></i>New or changed</span><span><i style="background:${PAL.navy3}"></i>Unchanged</span><span><i></i>None filed</span></div>
       <div class="pn-yearkey"><span><b class="pn-y-dot pn-y-dot-key" aria-hidden="true"></b>Institutions selecting it changed</span></div>
       <p class="pn-note">Institutions that selected it: ${named[0]} in ${YEARS[0]}, ${named[named.length - 1]} in ${YEARS[YEARS.length - 1]}.</p>${spark(named)}`;
   }
